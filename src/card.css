@@ -1,0 +1,76 @@
+.card {
+  width: 320px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  padding: 2rem;
+  border-radius: 10px;
+  margin: auto;
+
+  & img {
+    width: 20rem;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0px 0px 5px gray;
+  }
+
+  & figcaption {
+    font-size: xx-large;
+    font-weight: 600;
+    color: white;
+    text-shadow: 0px 0px 5px gray;
+  }
+
+  &.bulbasaur {
+    background-color: lightgreen;
+
+    &.arrived {
+      animation: apparition 1s backwards;
+    }
+  }
+
+  &.charmander {
+    background-color: lightsalmon;
+
+    &.arrived {
+      animation: apparition 1s backwards;
+    }
+  }
+
+  &.squirtle {
+    background-color: lightblue;
+
+    &.arrived {
+      animation: apparition 1s backwards;
+    }
+  }
+
+  &.pikachu {
+    background-color: palegoldenrod;
+
+    &.arrived {
+      animation: apparition 1s backwards;
+    }
+  }
+
+  &.mew {
+    background-color: lightpink;
+
+    &.arrived {
+      animation: apparition 1s backwards;
+    }
+  }
+}
+
+@keyframes apparition {
+  0% {
+    opacity: 0;
+    scale: 0;
+  }
+  100% {
+    opacity: 1;
+    scale: 1;
+    transform: rotateY(360deg);
+  }
+}

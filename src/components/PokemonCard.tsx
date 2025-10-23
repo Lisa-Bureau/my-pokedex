@@ -1,3 +1,5 @@
+import "../card.css";
+
 interface PokemonCardProps {
   pokemon: Pokemon;
 }
@@ -9,12 +11,8 @@ interface Pokemon {
 
 function PokemonCard({ pokemon }: PokemonCardProps) {
   return (
-    <figure>
-      {pokemon.imgSrc !== undefined ? (
-        <img src={pokemon.imgSrc} alt={pokemon.name} />
-      ) : (
-        <p>???</p>
-      )}
+    <figure className={`card ${pokemon.name} arrived`}>
+      <img src={pokemon.imgSrc} alt={pokemon.name} />
       <figcaption>{pokemon.name}</figcaption>
     </figure>
   );
