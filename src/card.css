@@ -32,34 +32,18 @@
 
   &.charmander {
     background-color: lightsalmon;
-
-    &.arrived {
-      animation: apparition 1s backwards;
-    }
   }
 
   &.squirtle {
     background-color: lightblue;
-
-    &.arrived {
-      animation: apparition 1s backwards;
-    }
   }
 
   &.pikachu {
     background-color: palegoldenrod;
-
-    &.arrived {
-      animation: apparition 1s backwards;
-    }
   }
 
   &.mew {
     background-color: lightpink;
-
-    &.arrived {
-      animation: apparition 1s backwards;
-    }
   }
 }
 
